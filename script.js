@@ -9,3 +9,4 @@ items.forEach(([e,n,p,t],i)=>{const d=document.createElement("div");d.className=
 document.getElementById("clear").onclick=()=>{for(const i in box)delete box[i];draw()};
 draw();
 }
+document.documentElement.style.setProperty("--drift",-(Date.now()/1000%14)+"s");
