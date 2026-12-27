@@ -1,4 +1,4 @@
-:root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);--bg:#fff0e8;--card:#fff6f9;--ink:#6b2a47;--pink:#f7a8c4;--mint:#cdeee0;--butter:#fff0b8}
+:root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);--bg:#fff1f7;--card:#fff6f9;--ink:#6b2a47;--pink:#f7a8c4;--mint:#cdeee0;--butter:#fff0b8}
 @media(prefers-color-scheme:dark){:root:not([data-theme=light]){color-scheme:dark;--bg:#331b27;--card:#452536;--ink:#ffdbe7;--pink:#a84d70;--mint:#285144;--butter:#5c4d22}}
 :root[data-theme=dark]{color-scheme:dark;--bg:#331b27;--card:#452536;--ink:#ffdbe7;--pink:#a84d70;--mint:#285144;--butter:#5c4d22}
 *{box-sizing:border-box;margin:0}
@@ -10,11 +10,11 @@ body{background:var(--bg);color:var(--ink);font:17px/1.6 Nunito,system-ui,sans-s
 h1,h2,h3{font-family:Chewy,cursive;font-weight:400;line-height:1.1}
 h1{font-size:clamp(3rem,12vw,6rem)}h2{font-size:2.2rem;margin-bottom:16px}h3{font-size:1.4rem}
 .awning{height:56px;background:repeating-linear-gradient(90deg,var(--pink) 0 40px,var(--card) 40px 80px);-webkit-mask:radial-gradient(20px at 50% 36px,#000 98%,#0000) 0 0/40px 100%,linear-gradient(#000 36px,#0000 36px)}
-main{max-width:900px;margin:auto;padding:0 20px}
-section{padding:40px 0}
+main{max-width:1040px;margin:auto;padding:0 20px}
+section{padding:24px 0}
 header{text-align:center}
 .menu{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:18px}
-.item{background:var(--card);border-radius:120px 120px 20px 20px;padding:28px 20px 20px;text-align:center}
+.item{background:var(--card);border-radius:20px;padding:28px 20px 20px;text-align:center}
 .item span{font-size:3.5rem;display:block}
 button,.btn{font:700 1rem Nunito,sans-serif;color:var(--ink);background:var(--pink);border:0;border-radius:99px;padding:10px 20px;margin-top:10px;cursor:pointer;text-decoration:none;display:inline-block}
 :focus-visible{outline:3px solid var(--ink);outline-offset:2px}
@@ -24,3 +24,8 @@ footer{text-align:center;padding:24px}
 nav{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;padding:8px 12px}
 nav a{color:var(--ink);background:var(--card);border-radius:99px;padding:6px 16px;font-weight:700;text-decoration:none}
 nav a[aria-current]{background:var(--pink)}
+.panel{background:var(--card);border-radius:24px;padding:28px;text-align:center}
+.menu .item{border:2px dashed var(--pink)}
+.item svg{width:96px;height:96px;display:block;margin:0 auto 10px}
+.initial{width:88px;height:88px;border-radius:50%;background:var(--pink);font:2.6rem/88px Chewy,cursive;margin:0 auto 12px}
+.wide{background:var(--card);border-radius:24px;padding:28px}
