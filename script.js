@@ -14,6 +14,7 @@ draw();
 }
 document.documentElement.style.setProperty("--drift",-(Date.now()/1000%14)+"s");
 
+// extra features
 (()=>{
 const main=document.querySelector("main"),page=document.querySelector("nav a[aria-current]")?.textContent;
 const add=(where,h)=>main.insertAdjacentHTML(where,h);
@@ -40,5 +41,15 @@ document.getElementById("menu")?.addEventListener("click",e=>{
 });
 })();
 
-// little cake row above the footer
 document.querySelector("footer").insertAdjacentHTML("beforebegin",'<div class="cakes" aria-hidden="true">'+"<i></i>".repeat(5)+"</div>");
+
+if(!matchMedia("(prefers-reduced-motion: reduce)").matches&&"IntersectionObserver" in window){
+  const seen=new IntersectionObserver(list=>{
+    list.filter(e=>e.isIntersecting).forEach((e,i)=>{
+      seen.unobserve(e.target);
+      e.target.style.opacity="";
+      e.target.animate([{opacity:0,translate:"0 30px",scale:".95"},{opacity:1,translate:"0 0",scale:"1"}],{duration:600,delay:i*100,easing:"cubic-bezier(.3,1.4,.5,1)",fill:"backwards"});
+    });
+  },{threshold:.15});
+  document.querySelectorAll("main h2,main .panel,main .item,main .wide,main .box,main .visit").forEach(el=>{el.style.opacity="0";seen.observe(el)});
+}
