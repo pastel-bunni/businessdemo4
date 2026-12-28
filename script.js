@@ -10,3 +10,8 @@ document.getElementById("clear").onclick=()=>{for(const i in box)delete box[i];d
 draw();
 }
 document.documentElement.style.setProperty("--drift",-(Date.now()/1000%14)+"s");
+document.querySelectorAll("[data-part] button").forEach(b=>b.onclick=()=>{
+  const row=b.closest("[data-part]");
+  row.querySelectorAll("button").forEach(x=>x.setAttribute("aria-pressed",x===b));
+  document.getElementById("cake").style.setProperty("--"+row.dataset.part,b.dataset.c);
+});
