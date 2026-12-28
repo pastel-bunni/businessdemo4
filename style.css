@@ -97,3 +97,8 @@ footer .panel{border:0}
 .menu>*:nth-child(3n){border:6px double #ee82a8;border-radius:14px 36px}
 .box{border-style:dashed;border-color:#a06a55}
 .wide::before{margin:-32px -32px 14px;position:relative;z-index:1}
+.visit{background-color:var(--card)}
+.panel:not(footer .panel),.menu .item,.wide,.box,.visit{background-image:radial-gradient(#f7a8c455 4px,#0000 5px),radial-gradient(#f7a8c455 4px,#0000 5px);background-size:32px 32px;background-position:0 0,16px 16px}
+.menu>*:nth-child(3n+2):nth-child(n){background-image:linear-gradient(90deg,#f7a8c433 50%,#0000 50%),linear-gradient(#f7a8c433 50%,#0000 50%);background-size:28px 28px;background-position:0 0}
+.menu>*:nth-child(3n):nth-child(n){background-image:repeating-linear-gradient(45deg,#f7a8c430 0 10px,#0000 10px 22px);background-size:auto}
+footer .panel::before{background:radial-gradient(ellipse 50% 100% at 50% 100%,var(--pink) 98%,#0000) 0 0/32px 16px;background-repeat:round no-repeat}
