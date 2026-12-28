@@ -47,10 +47,6 @@ button,.btn,nav a{border-radius:99px;border:3px solid #fff;outline:2px solid #ee
 button::before,.btn::before,nav a::before{content:"\2665\FE0E";margin-right:7px;color:#fff;text-shadow:0 1px 2px #b0305f}
 button:active,.btn:active,nav a:active{transform:translateY(4px);box-shadow:0 1px 0 #e9759f}
 button[aria-pressed=true]{background:#ee82a8;color:#3d1226}
-#cake{width:180px;margin:0 auto 16px;--sponge:#f6d79a;--icing:#f48fb1;--top:#c2185b}
-#cake span{display:block;height:90px;border-radius:8px 8px 18px 18px;background:linear-gradient(var(--sponge) 40%,var(--icing) 40% 55%,var(--sponge) 55%)}
-#cake b{display:block;height:34px;border-radius:50% 50% 12px 12px;background:var(--icing);margin-bottom:-6px;position:relative}
-#cake i{display:block;width:28px;height:28px;border-radius:50%;background:var(--top);margin:0 auto -10px;position:relative;z-index:1;border:2px solid #6b2a47}
 .sign{width:fit-content;margin:16px auto 0;background:var(--card);border:3px dashed var(--pink);border-radius:16px;padding:8px 22px;font-weight:700}
 .tag{border:2px dashed var(--pink);transform:rotate(-2deg)}
 .tag:nth-child(even){transform:rotate(2deg)}
@@ -68,3 +64,16 @@ h1,h2{color:#6b3424;text-shadow:3px 3px 0 #fff}
 .cakes i::before{content:"";position:absolute;width:14px;height:14px;border-radius:50%;background:#c2185b;left:17px;top:-11px}
 .awning{display:none}
 footer a{color:var(--ink);font-weight:700}
+.sign{margin:8px auto 24px}
+nav{width:fit-content;max-width:calc(100% - 24px);margin:16px auto 8px;padding:12px 16px 8px;gap:12px;background:var(--card);border:3px dashed var(--pink);border-radius:32px;box-shadow:0 6px 16px #6b2a4726}
+h2{text-align:center}
+.menu{display:flex;flex-wrap:wrap;justify-content:center}
+.menu>*{flex:0 1 310px}
+.sign{margin:12px auto 36px}
+footer{padding:24px 0 0}
+footer .panel{max-width:none;margin:0;border-radius:0}
+footer .panel::before{border-radius:0}
+.socials{display:flex;justify-content:center;gap:28px;margin:12px 0}
+.socials a{display:flex;flex-direction:column;align-items:center;font-size:.85rem;text-decoration:none;transition:transform .15s}
+.socials a:hover{transform:translateY(-4px) rotate(-4deg)}
+.socials svg{width:54px;height:54px}
