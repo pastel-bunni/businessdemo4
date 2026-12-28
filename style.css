@@ -57,3 +57,14 @@ button[aria-pressed=true]{background:#ee82a8;color:#3d1226}
 details{border-bottom:2px dashed var(--pink);padding:10px 0}
 summary{cursor:pointer;font-weight:700}
 .sprinkle{position:fixed;width:6px;height:14px;border-radius:6px;pointer-events:none;z-index:20}
+.awning{position:relative}
+.wide::before,footer .panel::before{content:"";display:block;height:30px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='30'%3E%3Cpath fill='%237b4a38' d='M0 0H120V8Q110 8 108 18a7 7 0 0 1-14 0Q92 8 80 9Q72 9 70 24a7 7 0 0 1-14 0Q54 8 42 9Q34 9 33 14a6 6 0 0 1-12 0Q19 8 0 8Z'/%3E%3C/svg%3E")}
+.wide::before{margin:-28px -28px 14px;border-radius:24px 24px 0 0}
+footer .panel::before{margin:-28px -28px 8px;border-radius:24px 24px 0 0}
+h1,h2{color:#6b3424;text-shadow:3px 3px 0 #fff}
+@media(prefers-color-scheme:dark){h1,h2{color:var(--ink);text-shadow:3px 3px 0 #6b3424}}
+.cakes{display:flex;justify-content:center;gap:28px;padding:20px}
+.cakes i{width:48px;height:36px;border-radius:6px 6px 12px 12px;background:linear-gradient(#f48fb1 30%,#7b4a38 30% 60%,#ffe3ec 60% 70%,#7b4a38 70%);position:relative}
+.cakes i::before{content:"";position:absolute;width:14px;height:14px;border-radius:50%;background:#c2185b;left:17px;top:-11px}
+.awning{display:none}
+footer a{color:var(--ink);font-weight:700}
